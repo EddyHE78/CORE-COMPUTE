@@ -1,0 +1,16 @@
+# Fichiers Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Clés SSH (TRÈS IMPORTANT !)
+*.pem
+*.key
+linux-key-pair.pem
+
+# Autres fichiers sensibles
+crash.log
+override.tf
+override.tf.json
