@@ -128,3 +128,10 @@ variable "name_ec2" {
 
 
 }
+
+variable "region" {
+  description = "quel région"
+  type        = string
+
+
+}

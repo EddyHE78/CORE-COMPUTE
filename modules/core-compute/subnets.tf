@@ -3,12 +3,6 @@
 ########################
 
 
-#DATA = list zones
-data "aws_availability_zones" "az-checker" {
-  state = "available"
-}
-
-
 
 resource "aws_subnet" "subnet_private_a" {
   vpc_id            = aws_vpc.vpc-5SRCJ.id
