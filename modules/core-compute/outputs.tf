@@ -33,3 +33,6 @@ output "private_subnet_ids" {
 output "all_regions" {
   value = data.aws_regions.available.names
 }
+
+
+

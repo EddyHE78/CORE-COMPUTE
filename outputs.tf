@@ -25,6 +25,6 @@ output "private_subnets" {
 }
 
 output "allregions" {
-value = module.core-compute.all_regions
+  value = module.core-compute.all_regions
 
 }

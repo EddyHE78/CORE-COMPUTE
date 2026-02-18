@@ -1,9 +1,12 @@
+## Quel régieon####
+region = "eu-west-3"
+
 ##############
 #Création VPC#
 ##############
 
 cidr_vpc = "10.0.0.0/16"
-name_vpc = "test"
+name_vpc = "VPC-bonjour"
 
 #####################
 #Info subnet private#

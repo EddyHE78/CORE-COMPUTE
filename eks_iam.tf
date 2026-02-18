@@ -1,5 +1,5 @@
-########################
-# IAM pour le cluster #
+######################
+#IAM pour le cluster#
 ########################
 
 resource "aws_iam_role" "eks_cluster_role" {
@@ -27,9 +27,9 @@ resource "aws_iam_role_policy_attachment" "eks_cluster_AmazonEKSServicePolicy" {
   policy_arn = "arn:aws:iam::aws:policy/AmazonEKSServicePolicy"
 }
 
-#######################
-# IAM pour les ec2  #
-#######################
+####################
+# IAM pour les ec2 #
+##################
 
 resource "aws_iam_role" "eks_nodes_role" {
   name = "${var.name_vpc}-eks-nodes-role"
